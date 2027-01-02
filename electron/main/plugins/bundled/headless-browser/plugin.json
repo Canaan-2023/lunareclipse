@@ -1,0 +1,17 @@
+{
+  "name": "headless-browser",
+  "description": "浏览器控制工具（AI 直接浏览/操作网页）：单一入口 browser 按 action 导航/快照/点击/输入/滚动/执行脚本/状态/接管系统默认浏览器。页面快照把网页转成可读文本结构，AI 不需看图就能理解页面并操作。自动发现本机任意常见浏览器内核（Edge/Chrome/Brave/Firefox 等，缺失或全部不可用时自动降级内置无头内核），可选接管对方系统的默认浏览器（复用其登录态）。",
+  "version": "1.1.0",
+  "author": "ABYSSAC",
+  "tools": [
+    {
+      "id": "browser",
+      "name": "浏览器",
+      "category": "browser",
+      "description": "浏览器控制单一入口（action 选择动作）：navigate 打开网页 / snapshot 页面结构快照 / click 点击元素 / type 输入文本 / scroll 滚动 / evaluate 执行 JS / status 状态 / takeover 接管系统默认浏览器。",
+      "defaultEnabled": true,
+      "riskLevel": "medium",
+      "agents": ["frontend"]
+    }
+  ]
+}

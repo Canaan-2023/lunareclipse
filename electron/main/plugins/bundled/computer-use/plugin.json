@@ -1,0 +1,18 @@
+{
+  "name": "computer-use",
+  "description": "系统级电脑操控（开源 computer-use / cua-driver 思路的 Windows 零依赖实现）：单一入口 computer 按 action 操控截屏 / 鼠标 / 键盘 / 窗口。默认启用；高风险动作仍受权限策略与用户授权约束。参考开源 computer-use 方案语义。",
+  "version": "1.1.0",
+  "author": "ABYSSAC",
+  "tools": [
+    {
+      "id": "computer",
+      "name": "电脑操控",
+      "category": "computer",
+      "description": "电脑操控单一入口（action 选择动作）：screen_capture 截屏并返回图像 / screen_info / mouse_move / mouse_click / mouse_double_click / mouse_drag / mouse_scroll / key_press / type_text / app_list / app_focus。点击/输入类动作可带 screenshot=true 做完顺手返回新截图。鼠标坐标使用最近一次截图上的像素坐标（内部换算物理坐标）。",
+      "defaultEnabled": true,
+      "riskLevel": "high",
+      "agents": ["frontend"],
+      "caps": ["system:input"]
+    }
+  ]
+}
